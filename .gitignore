@@ -1,0 +1,4 @@
+build/*
+
+# OS
+.DS_Store
